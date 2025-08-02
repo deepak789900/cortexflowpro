@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pandas
+pm4py==2.7.16
+python-dotenv
+
+sqlalchemy
+psycopg2-binary
